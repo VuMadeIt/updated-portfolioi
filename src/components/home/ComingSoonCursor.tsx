@@ -30,7 +30,7 @@ export function useComingSoonCursor(enabled: boolean) {
   return { cursor, handlers };
 }
 
-/** Pixel-perfect blue arrow (matches site CSS cursor assets). */
+/** Pixel-perfect grey arrow (matches site CSS cursor assets). */
 export function BlueArrowCursor({ className }: { className?: string }) {
   return (
     <svg
@@ -43,7 +43,7 @@ export function BlueArrowCursor({ className }: { className?: string }) {
     >
       <path
         d="M3.2 2.4 L3.2 18.6 L7.4 14.5 L10.6 21.2 L13.4 19.9 L10.2 13.2 L15.8 13.2 Z"
-        fill="#3b82f6"
+        fill="#71717a"
         stroke="#ffffff"
         strokeWidth="1.4"
         strokeLinejoin="round"
@@ -54,7 +54,7 @@ export function BlueArrowCursor({ className }: { className?: string }) {
 
 /** Shared badge classes for Coming Soon / Design “you” labeled cursors. */
 export const labeledCursorBadgeClass =
-  "mt-[14px] ml-0.5 whitespace-nowrap bg-[#3b82f6] px-2 py-1 font-['Lucas',sans-serif] text-[11px] font-medium leading-none text-white shadow-sm";
+  "mt-[14px] ml-0.5 whitespace-nowrap bg-zinc-600 px-2 py-1 font-['Lucas',sans-serif] text-[11px] font-medium leading-none text-white shadow-sm";
 
 
 /**

@@ -144,10 +144,10 @@ export const fontFamilies: {
   fontFamily?: string;
 }[] = [
   {
-    name: "Figtree",
-    stack: "'Figtree', sans-serif",
+    name: "Plus Jakarta Sans",
+    stack: "'Plus Jakarta Sans', sans-serif",
     fontFamily: "'Lucas', sans-serif",
-    usage: "",
+    usage: "Site-wide UI (aliased as Lucas)",
     tag: "canonical",
   },
   { name: "SF Pro", stack: "'SF Pro', -apple-system, sans-serif", usage: "", tag: "experiment" },
