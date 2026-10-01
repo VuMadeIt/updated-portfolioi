@@ -181,8 +181,7 @@ const staticProjects: Project[] = [
       "A Google-style song recognition experience with live audio matching and power search.",
     imageSrc: "/images/search-a-song.jpg",
     videoSrc: "",
-    tryItOutHref:
-      "https://github.com/VuMadeIt/lucasvu/tree/main/google%20song/google-song-search",
+    tryItOutHref: "https://google-song-search.vercel.app",
     backgroundColor: "#ffffff",
     toolCategories: [
       { label: "Product", tools: ["Song Recognition", "Power Search"] },
