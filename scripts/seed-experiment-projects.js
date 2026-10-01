@@ -41,6 +41,45 @@ const experimentProjects = [
     order: 1,
     isPublished: true,
   },
+  {
+    _type: 'experimentProject',
+    projectId: 'search-a-song',
+    title: 'Search a Song',
+    year: '2026',
+    description:
+      'A Google-style song recognition experience with live audio matching and power search.',
+    tryItOutHref:
+      'https://github.com/VuMadeIt/lucasvu/tree/main/google%20song/google-song-search',
+    backgroundColor: '#ffffff',
+    toolCategories: [
+      {
+        _type: 'toolCategory',
+        _key: 'product',
+        label: 'Product',
+        tools: ['Song Recognition', 'Power Search'],
+      },
+      {
+        _type: 'toolCategory',
+        _key: 'development',
+        label: 'Development',
+        tools: ['Next.js', 'Framer Motion', 'Material Web'],
+      },
+      {
+        _type: 'toolCategory',
+        _key: 'apis',
+        label: 'APIs',
+        tools: ['AudD', 'Shazam', 'iTunes'],
+      },
+      {
+        _type: 'toolCategory',
+        _key: 'role',
+        label: 'Role',
+        tools: ['Full-stack Engineer'],
+      },
+    ],
+    order: 2,
+    isPublished: true,
+  },
 ];
 
 async function seedProjects() {

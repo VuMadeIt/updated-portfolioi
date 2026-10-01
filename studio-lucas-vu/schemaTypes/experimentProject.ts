@@ -16,6 +16,7 @@ export const experimentProject = defineType({
         list: [
           {title: 'Parrot', value: 'parrot'},
           {title: 'Creators Collective', value: 'creators-collective'},
+          {title: 'Search a Song', value: 'search-a-song'},
         ],
       },
       validation: (rule) => rule.required(),

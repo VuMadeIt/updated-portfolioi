@@ -48,6 +48,13 @@ const portfolio = [
     description: "Creators Collective description",
     imageSrc: "/videos/creators-collective.mp4",
   },
+  {
+    id: "search-a-song",
+    title: "Search a Song",
+    year: "2026",
+    description: "Search a Song description",
+    imageSrc: "/images/search-a-song.jpg",
+  },
 ];
 
 test("normalizes legacy Sanity ids to portfolio ids", () => {
@@ -69,7 +76,7 @@ test("returns the next two portfolio projects for also check out", () => {
 });
 
 test("wraps around the portfolio order", () => {
-  const picks = getAlsoCheckOutFromPortfolio(portfolio, "creators-collective");
+  const picks = getAlsoCheckOutFromPortfolio(portfolio, "search-a-song");
 
   assert.deepEqual(
     picks.map((project) => project.id),
@@ -82,7 +89,7 @@ test("skips coming soon projects like warframe and parrot", () => {
 
   assert.deepEqual(
     picks.map((project) => project.id),
-    ["creators-collective", "maple-leaf-foods"],
+    ["creators-collective", "search-a-song"],
   );
   assert.ok(!picks.some((project) => project.id === "parrot"));
   assert.ok(!picks.some((project) => project.id === "warframe"));

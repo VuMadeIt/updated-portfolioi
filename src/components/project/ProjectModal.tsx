@@ -219,6 +219,7 @@ function getBreadcrumbProjectName(projectId: string, project: Project | null): s
   if (projectId === "adobe" || projectId === "ripple") return "Ripple";
   if (projectId === "nasa" || projectId === "shufflr") return "Shufflr";
   if (projectId === "parrot") return "Parrot";
+  if (projectId === "search-a-song") return "Search a Song";
   if (projectId === "apple" || projectId === "warframe") return "Warframe";
 
   if (

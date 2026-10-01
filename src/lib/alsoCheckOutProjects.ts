@@ -22,6 +22,7 @@ export const PORTFOLIO_ORDER = [
   "shufflr",
   "parrot",
   "creators-collective",
+  "search-a-song",
 ] as const;
 
 const MAIN_PORTFOLIO_IDS = new Set<string>([
@@ -43,6 +44,7 @@ const PORTFOLIO_ID_ALIASES: Record<string, (typeof PORTFOLIO_ORDER)[number]> = {
   nasa: "shufflr",
   parrot: "parrot",
   "creators-collective": "creators-collective",
+  "search-a-song": "search-a-song",
 };
 
 export function normalizePortfolioProjectId(

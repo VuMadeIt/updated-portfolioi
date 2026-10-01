@@ -173,6 +173,24 @@ const staticProjects: Project[] = [
       { label: "Team", tools: ["4 Web Designers", "1 Design Lead"] },
     ],
   },
+  {
+    id: "search-a-song",
+    title: "Search a Song",
+    year: "2026",
+    description:
+      "A Google-style song recognition experience with live audio matching and power search.",
+    imageSrc: "/images/search-a-song.jpg",
+    videoSrc: "",
+    tryItOutHref:
+      "https://github.com/VuMadeIt/lucasvu/tree/main/google%20song/google-song-search",
+    backgroundColor: "#ffffff",
+    toolCategories: [
+      { label: "Product", tools: ["Song Recognition", "Power Search"] },
+      { label: "Development", tools: ["Next.js", "Framer Motion", "Material Web"] },
+      { label: "APIs", tools: ["AudD", "Shazam", "iTunes"] },
+      { label: "Role", tools: ["Full-stack Engineer"] },
+    ],
+  },
 ];
 
 type ProjectMediaProps = {
@@ -395,7 +413,7 @@ type ProjectCardProps = {
   index?: number;
 };
 
-const SIDE_PROJECT_IDS = ["parrot", "creators-collective"];
+const SIDE_PROJECT_IDS = ["parrot", "creators-collective", "search-a-song"];
 /** Experiments kept in data/routes but omitted from the home experiments grid. */
 const HIDDEN_EXPERIMENT_IDS: string[] = [];
 const MAIN_PROJECT_IDS = ["warframe", "maple-leaf-foods", "ripple", "shufflr"];
