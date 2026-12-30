@@ -1,6 +1,8 @@
 # Lucas Vu portfolio
 
-Personal portfolio site for [Lucas Vu](https://github.com/VuMadeIt).
+My previous portfolio, with a film diary, a library and a design system page. The current one is at [lucasvu.work](https://lucasvu.work) ([code](https://github.com/VuMadeIt/insaneportfolio)).
+
+**[See this version](https://lucas-vu.vercel.app)**
 
 **Repository:** [https://github.com/VuMadeIt/updated-portfolioi](https://github.com/VuMadeIt/updated-portfolioi)
 
@@ -17,3 +19,7 @@ Personal portfolio site for [Lucas Vu](https://github.com/VuMadeIt).
 npm install
 npm run dev
 ```
+
+## License
+
+[MIT](LICENSE)
